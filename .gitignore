@@ -1,0 +1,8 @@
+CLAUDE.md
+borradores/
+datos/raw/
+datos/derivados/
+datos/referencia/
+__pycache__/
+.DS_Store
+._*
