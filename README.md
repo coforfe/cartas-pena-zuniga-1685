@@ -8,7 +8,7 @@
 > - **The three letters are read**, except for two signs. [Here is the reading](lectura_pena_1685.en.md).
 > - **The key was worked out here**, only from the signs of these letters and the Spanish of *Don Quixote*. One passage was set aside before the search; the closed table reads it.
 > - We have found no earlier reading ([limits](#limits)).
-> - Review by a human expert is **still needed**.
+> - Notice on Cyphersolver: [5515](https://github.com/dbourdeau/cyphersolver/issues/5515). Review by a human expert is **still needed**.
 
 **Go to:** [Context and people](#context-and-people) · [What it says](#what-it-says-in-spanish-and-in-english) · [The key and the system](#the-key-and-the-cipher-system) · [Tests](#all-the-tests-in-order) · [Limits](#limits) · [Reproduce it](#how-to-reproduce-it)
 

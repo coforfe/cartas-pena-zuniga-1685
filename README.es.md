@@ -8,7 +8,7 @@
 > - **Leídas las tres cartas**, menos dos signos. [Aquí está la lectura](lectura_pena_1685.md).
 > - **La clave se ha sacado aquí**, solo con los signos de estas cartas y el castellano del *Quijote*. Antes de buscarla se apartó un pasaje; la tabla cerrada lo lee.
 > - No hemos encontrado ninguna lectura anterior ([límites](#límites)).
-> - **Falta** la revisión de una persona experta.
+> - Aviso en Cyphersolver: [5515](https://github.com/dbourdeau/cyphersolver/issues/5515). **Falta** la revisión de una persona experta.
 
 **Ir a:** [Contexto y personas](#contexto-y-personas) · [Qué dice](#qué-dice-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) · [Repetirlo](#cómo-repetirlo)
 
