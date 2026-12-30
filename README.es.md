@@ -32,6 +32,7 @@ Es un estudio histórico y lingüístico. «Cifra», «clave» y «descifrar» s
 - **La tabla funciona en el pasaje apartado** (comprobado). Lee 228 letras con una nota de −2,05; la mejor de 1.000 tablas barajadas se queda en −4,22 (prueba 4).
 - **Los números van en filas de cinco**: una consonante con a, e, i, o, u (comprobado). Con los números desordenados, el mismo programa da notas mucho peores (prueba 3).
 - **Se leen 854 de los 856 signos con sentido**: 841 (98,2 %) tal como están escritos y 13 con una pequeña enmienda, todas [a la vista](resultados/lectura_por_signos_v1.txt).
+- **Por palabras, 321 de 337 (95,3 %)** salen enteras sin tocar nada, contando los códigos de palabra ([lista](resultados/palabras_v1.tsv)). Las otras 16 llevan una enmienda, un signo sin leer o el 214, que es solo probable.
 - **La historia encaja** (inferido): Agurto era el gobernador nuevo, el proceso de la Cantina acababa de ocurrir y Lira era secretario del Despacho.
 
 ### Lo que no sabemos
@@ -179,6 +180,7 @@ python3 -I analisis/buscador_letras.py . carta 3000000
 python3 -I analisis/buscador_filas.py . 301 8 200 orden
 python3 -I analisis/prueba_apartado.py . comprobar
 python3 -I analisis/edicion_1685.py .
+python3 -I analisis/recuento_palabras.py .
 ```
 
 ## Licencia y créditos

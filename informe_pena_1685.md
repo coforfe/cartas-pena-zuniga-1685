@@ -85,6 +85,7 @@ De [`recuento_v1.json`](resultados/recuento_v1.json), que escribe `analisis/edic
 | Sin valor (7, 8, 9, 300, 320, 360, 400 y un garabato) | 27 | aparte |
 
 - Entre los 841 está el 214, «respuesta», que es solo probable.
+- **Por palabras** (`analisis/recuento_palabras.py`, `resultados/palabras_v1.tsv`): de 337, 309 salen enteras de la tabla de letras y sílabas (91,7 %) y 12 son códigos de palabra seguros por el sentido: 321 (95,3 %). Quedan fuera 13 con enmienda, 2 con un signo sin leer y la del 214.
 - **Las 13 enmiendas** están en [`edicion_1685_datos.py`](analisis/edicion_1685_datos.py): en siete falta una marca o la raya está mal puesta; en cuatro hay un signo equivocado; uno está tapado por un borrón y otro sobra.
 - La lectura en palabras se compara, letra a letra, con lo que dan los signos: coinciden los quince apartados en que está dividida.
 

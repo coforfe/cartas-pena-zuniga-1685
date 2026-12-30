@@ -1,0 +1,338 @@
+renglones	palabra	signos	estado
+10.1.1-10.1.8	son	23= t	limpia
+10.1.1-10.1.8	más	20- m	limpia
+10.1.1-10.1.8	vivas	12= 10= f^	limpia
+10.1.1-10.1.8	las	15 y-	limpia
+10.1.1-10.1.8	esperanzas	J m 3= 15- a^ ba f^	limpia
+10.1.1-10.1.8	del	11. q^	limpia
+10.1.1-10.1.8	señor	21= 33- z	limpia
+10.1.1-10.1.8	Agurto	f- 24 e^ 33=	limpia
+10.1.1-10.1.8	de	11.	limpia
+10.1.1-10.1.8	que	6	limpia
+10.1.1-10.1.8	se	21=	limpia
+10.1.1-10.1.8	le	25	limpia
+10.1.1-10.1.8	continuará;	4 t 32= 34- f- 15-	limpia
+10.1.1-10.1.8	y	q	limpia
+10.1.1-10.1.8	todo	33= 13.	limpia
+10.1.1-10.1.8	lo	45	limpia
+10.1.1-10.1.8	fía	3. f	limpia
+10.1.1-10.1.8	de	11.	limpia
+10.1.1-10.1.8	la	15	limpia
+10.1.1-10.1.8	señora	21= 33- 15-	limpia
+10.1.1-10.1.8	que	6	limpia
+10.1.1-10.1.8	le	25	limpia
+10.1.1-10.1.8	hizo	4- bo	limpia
+10.1.1-10.1.8	maestre	20- J m n 25-	limpia
+10.1.1-10.1.8	de	11.	limpia
+10.1.1-10.1.8	campo	1 v^ 5=	limpia
+10.1.1-10.1.8	[general]	172	codigo
+10.1.1-10.1.8	con	4 a^	limpia
+10.1.1-10.1.8	el	J e	limpia
+10.1.1-10.1.8	acendiente	f- 2 t 12. y^ a^ 31=	limpia
+10.1.1-10.1.8	que	6	limpia
+10.1.1-10.1.8	va	10=	limpia
+10.1.1-10.1.8	ganando	20 30- t 13.	limpia
+10.1.1-10.1.8	su	24=	limpia
+10.1.1-10.1.8	marido	20- 35- 13.	limpia
+10.1.1-10.1.8	con	4 a^	limpia
+10.1.1-10.1.8	el	J e	limpia
+10.1.1-10.1.8	[Rey]	215.	codigo
+10.1.9-10.2.2	este	J m 31=	limpia
+10.1.9-10.2.2	[gobernador]	165	codigo
+10.1.9-10.2.2	continúa	4 a^ 32= 34- f	limpia
+10.1.9-10.2.2	sus	24= m	limpia
+10.1.9-10.2.2	máximas	20- p o- 20- f^	limpia
+10.1.9-10.2.2	de	11.	limpia
+10.1.9-10.2.2	ganar	20 30- z	limpia
+10.1.9-10.2.2	aplauso	f x 15 o 23=	limpia
+10.2.3-10.2.8	el	J q^	limpia
+10.2.3-10.2.8	audiencier	f o 12. y^ t 3 a- z	limpia
+10.2.3-10.2.8	y	q	limpia
+10.2.3-10.2.8	Cristin;	h 35- m 32= a^	limpia
+10.2.3-10.2.8	con	4 t	limpia
+10.2.3-10.2.8	esto	J m 33=	limpia
+10.2.3-10.2.8	se	21=	limpia
+10.2.3-10.2.8	promete	x 45- 21- 31=	limpia
+10.2.3-10.2.8	el	J e	limpia
+10.2.3-10.2.8	primero	c^ 35- 21- 45-	limpia
+10.2.3-10.2.8	afirmarse	f 3. z 20- e^ 21=	limpia
+10.2.3-10.2.8	en	y^ t	limpia
+10.2.3-10.2.8	su	24=	limpia
+10.2.3-10.2.8	puesto	6= J m 33=	limpia
+10.2.3-10.2.8	y	q	limpia
+10.2.3-10.2.8	que	6	limpia
+10.2.3-10.2.8	cesará	2 20= 15-	limpia
+10.2.3-10.2.8	la	15	limpia
+10.2.3-10.2.8	persecución	3= z- 21= 5 3 do	limpia
+10.2.3-10.2.8	que	6	limpia
+10.2.3-10.2.8	ha	2-	limpia
+10.2.3-10.2.8	padecido	2= 11. 3 13.	limpia
+10.2.3-10.2.8	De	11.	limpia
+10.2.3-10.2.8	Motes	23- 31= m	limpia
+10.2.9-10.2.12	Bergeyque	11 e^ 21 q 6	limpia
+10.2.9-10.2.12	De	11.	limpia
+10.2.9-10.2.12	Motes	23- n a- m	limpia
+10.2.9-10.2.12	Bergeyq	11 z 21 k^ y	limpia
+10.4.1-10.4.4	De	11.	limpia
+10.4.1-10.4.4	Motes	23- 31= m	limpia
+10.4.1-10.4.4	ahí	f 4-	limpia
+10.4.1-10.4.4	no	33-	limpia
+10.4.1-10.4.4	querrán	6 z 15 a^	enmienda
+10.4.1-10.4.4	a	f	limpia
+10.4.1-10.4.4	quien	y o c J t	limpia
+10.4.1-10.4.4	sepa	21= 2=	limpia
+10.4.1-10.4.4	dar	10. z	limpia
+10.4.1-10.4.4	la	15	limpia
+10.4.1-10.4.4	forma	4. e^ 20-	limpia
+10.4.1-10.4.4	que	6	limpia
+10.4.1-10.4.4	se	21=	limpia
+10.4.1-10.4.4	deviera	11. 12= J 15-	limpia
+10.4.1-10.4.4	a	f	limpia
+10.4.1-10.4.4	este	y^ m 31-	enmienda
+10.4.1-10.4.4	manejo	20- 31- 33	limpia
+10.4.5-10.4.6	picardías	4= 1 z 12. f m	limpia
+10.4.5-10.4.6	y	q	limpia
+10.4.5-10.4.6	tanto	30= t 33=	limpia
+10.4.5-10.4.6	abuso	f- 14 23=	limpia
+10.5.1-10.5.2	en	J a^	limpia
+10.5.1-10.5.2	este	y^ e^ 31=	enmienda
+10.5.1-10.5.2	[gobierno]	170	codigo
+10.5.1-10.5.2	el	a- e	limpia
+10.5.1-10.5.2	señor	21= 33- z	limpia
+10.5.1-10.5.2	Agurto	f- 24 z 33=	limpia
+11.4.1-11.4.9	muy	24- q	limpia
+11.4.1-11.4.9	estrecha	y^ m g^ 25- h 2-	limpia
+11.4.1-11.4.9	es	J y-	limpia
+11.4.1-11.4.9	la	15	limpia
+11.4.1-11.4.9	amistad	f 22- m n f- x^	limpia
+11.4.1-11.4.9	que	6	limpia
+11.4.1-11.4.9	tiene	32= a- 31-	limpia
+11.4.1-11.4.9	este	J m 31=	limpia
+11.4.1-11.4.9	[gobernador]	165	codigo
+11.4.1-11.4.9	con	4 t	limpia
+11.4.1-11.4.9	Lira,	35 15-	limpia
+11.4.1-11.4.9	el	y^ e	limpia
+11.4.1-11.4.9	qual	d^ o f q^	limpia
+11.4.1-11.4.9	con	4 t	limpia
+11.4.1-11.4.9	las	15 m	limpia
+11.4.1-11.4.9	inmensas	c a^ 21- t 20= y-	limpia
+11.4.1-11.4.9	ocupaciones	v 5 2= 3 e- 31- m	limpia
+11.4.1-11.4.9	del	11. e	limpia
+11.4.1-11.4.9	Despacho	11. f^ 2= h 5-	limpia
+11.4.1-11.4.9	no	33-	limpia
+11.4.1-11.4.9	deja	11. 30	limpia
+11.4.1-11.4.9	de	x^ J	limpia
+11.4.1-11.4.9	escrivirle	y^ m u^ 35- 12= z 25	limpia
+11.4.1-11.4.9	grandes	a 15 t 11. y-	enmienda
+11.4.1-11.4.9	volúmenes,	13= 55 21- 31- m	limpia
+11.4.1-11.4.9	y	q	limpia
+11.4.1-11.4.9	aora	f v 15-	limpia
+11.4.1-11.4.9	se	21=	limpia
+11.4.1-11.4.9	travaja	n 15- 10= 30	limpia
+11.4.1-11.4.9	con	4 t	limpia
+11.4.1-11.4.9	mayor	20- 13- z	limpia
+11.4.1-11.4.9	esfuerzo	J f^ 5. a- e^ bo	limpia
+11.4.1-11.4.9	para	2= 15-	limpia
+11.4.1-11.4.9	que	6	limpia
+11.4.1-11.4.9	continúe	4 t 32= 34- J	limpia
+11.4.1-11.4.9	su	24=	limpia
+11.4.1-11.4.9	interin	di 31= 35- t	limpia
+11.4.10-11.4.13	la	15	limpia
+11.4.10-11.4.13	[Reina]	216	codigo
+11.4.10-11.4.13	escrive	y^ m h 35- 11=	limpia
+11.4.10-11.4.13	con	4 t	limpia
+11.4.10-11.4.13	este	J y- 31=	limpia
+11.4.10-11.4.13	[correo]	126	codigo
+11.4.10-11.4.13	a	f	limpia
+11.4.10-11.4.13	la	15	limpia
+11.4.10-11.4.13	Piña	4= 30-	limpia
+11.4.10-11.4.13	que	6	limpia
+11.4.10-11.4.13	se	21=	limpia
+11.4.10-11.4.13	holgava	5- e 20 10=	limpia
+11.4.10-11.4.13	de	11.	limpia
+11.4.10-11.4.13	que	6	limpia
+11.4.10-11.4.13	se	21=	limpia
+11.4.10-11.4.13	le	25	limpia
+11.4.10-11.4.13	continuase	4 t 32= 34- s 21=	enmienda
+11.4.10-11.4.13	a	f	limpia
+11.4.10-11.4.13	Agurto	f- 24 z 33=	limpia
+11.4.10-11.4.13	en	de	limpia
+11.4.10-11.4.13	este	J m 31=	limpia
+11.4.10-11.4.13	[gobierno]	170.	codigo
+11.4.14-11.4.18	Justifica	34 m 32= 3. 1	limpia
+11.4.14-11.4.18	la	15	limpia
+11.4.14-11.4.18	[Reina]	216	codigo
+11.4.14-11.4.18	a	f	limpia
+11.4.14-11.4.18	la	15	limpia
+11.4.14-11.4.18	Cantin,	1 t 32= a^	limpia
+11.4.14-11.4.18	la	15	limpia
+11.4.14-11.4.18	llama	fa 20-	limpia
+11.4.14-11.4.18	inocente,	c 33- 2 t 31=	limpia
+11.4.14-11.4.18	y	q	limpia
+11.4.14-11.4.18	se	21=	limpia
+11.4.14-11.4.18	queja	6 30	limpia
+11.4.14-11.4.18	con	4 t	limpia
+11.4.14-11.4.18	grande	a 15- a^ 11.	limpia
+11.4.14-11.4.18	sentimiento	21= t 32= 22- J t 33=	limpia
+11.4.14-11.4.18	del	11. e	limpia
+11.4.14-11.4.18	rigor	35- 23 e^	limpia
+11.4.14-11.4.18	con	4 t	limpia
+11.4.14-11.4.18	que	6	limpia
+11.4.14-11.4.18	la	15	limpia
+11.4.14-11.4.18	han	2- t	limpia
+11.4.14-11.4.18	tratado	n 15- 30= 13.	limpia
+11.5.1-11.5.11	y	q	limpia
+11.5.1-11.5.11	con	4 a^	limpia
+11.5.1-11.5.11	esto	J m 33=	limpia
+11.5.1-11.5.11	tiene	32= y^ 31-	limpia
+11.5.1-11.5.11	pretexto	x 25- 31= p 33=	limpia
+11.5.1-11.5.11	de	11.	limpia
+11.5.1-11.5.11	hablar	2- g 15 z	limpia
+11.5.1-11.5.11	muy	24- q	limpia
+11.5.1-11.5.11	a	f	limpia
+11.5.1-11.5.11	menudo	21- 34- 13.	limpia
+11.5.1-11.5.11	pública	6= t^ 35 1	limpia
+11.5.1-11.5.11	y	k^	limpia
+11.5.1-11.5.11	secretamente	21= h 25- 30= 21- t 31=	limpia
+11.5.1-11.5.11	al	f e	limpia
+11.5.1-11.5.11	señor	21= 33- e^	limpia
+11.5.1-11.5.11	Agurto:	f- 24 z 33=	limpia
+11.5.1-11.5.11	un	o t	limpia
+11.5.1-11.5.11	día	12 f	enmienda
+11.5.1-11.5.11	la	15	limpia
+11.5.1-11.5.11	citó	3 33=	limpia
+11.5.1-11.5.11	en	J t	limpia
+11.5.1-11.5.11	la	15	limpia
+11.5.1-11.5.11	iglesia	o^ a 25 22= f	limpia
+11.5.1-11.5.11	de	11.	limpia
+11.5.1-11.5.11	las	15 m	limpia
+11.5.1-11.5.11	Ursulinas;	o z 24= 35 30- f^	limpia
+11.5.1-11.5.11	estava	y^ m 30= 10=	limpia
+11.5.1-11.5.11	muy	24- q	limpia
+11.5.1-11.5.11	engreydo	a- t m^ 25- q 13.	limpia
+11.5.1-11.5.11	y	k	enmienda
+11.5.1-11.5.11	con	4 t	limpia
+11.5.1-11.5.11	afeite	f- 2. 5- 31=	enmienda
+11.5.1-11.5.11	en	J t	limpia
+11.5.1-11.5.11	la	15	limpia
+11.5.1-11.5.11	cara;	1 15-	limpia
+11.5.1-11.5.11	la	15	limpia
+11.5.1-11.5.11	ha	2-	limpia
+11.5.1-11.5.11	mandado	20- t 10. 13.	limpia
+11.5.1-11.5.11	dar	x^ f z	limpia
+11.5.1-11.5.11	coche,	4 h 3-	limpia
+11.5.1-11.5.11	con	4 t	limpia
+11.5.1-11.5.11	que	6	limpia
+11.5.1-11.5.11	vemos	11= 23- m	limpia
+11.5.1-11.5.11	a	f-	limpia
+11.5.1-11.5.11	la	15	limpia
+11.5.1-11.5.11	señora	21= 33- 15-	limpia
+11.5.1-11.5.11	Piña	4= 30-	limpia
+11.5.1-11.5.11	andar	f- t 10. z	limpia
+11.5.1-11.5.11	por	5= e-	enmienda
+11.5.1-11.5.11	estas	J f^ 30= m	limpia
+11.5.1-11.5.11	calles	1 fe y-	limpia
+11.5.1-11.5.11	y	q	limpia
+11.5.1-11.5.11	en	y^ t	limpia
+11.5.1-11.5.11	el	a- e	limpia
+11.5.1-11.5.11	Tur	34= z	limpia
+11.5.1-11.5.11	con	4 a^	limpia
+11.5.1-11.5.11	la	15	limpia
+11.5.1-11.5.11	librea	35 t^ 25- f-	limpia
+11.5.1-11.5.11	del	11. e	limpia
+11.5.1-11.5.11	[gobernador]	165	codigo
+12.1.1-12.1.11	Parece	2= 25- 2	limpia
+12.1.1-12.1.11	que	6	limpia
+12.1.1-12.1.11	este	J m 31=	limpia
+12.1.1-12.1.11	[gobernador]	165	codigo
+12.1.1-12.1.11	se	21=	limpia
+12.1.1-12.1.11	promete	x 45- 21- 31=	limpia
+12.1.1-12.1.11	un	du	limpia
+12.1.1-12.1.11	largo	15 z 23	limpia
+12.1.1-12.1.11	interin	di 31= 35- t	limpia
+12.1.1-12.1.11	con	4 a^	limpia
+12.1.1-12.1.11	las	15 y-	limpia
+12.1.1-12.1.11	<206>es	206 a- f^	sin leer
+12.1.1-12.1.11	de	11.	limpia
+12.1.1-12.1.11	los	45 m	limpia
+12.1.1-12.1.11	que	6	limpia
+12.1.1-12.1.11	lo	45	limpia
+12.1.1-12.1.11	solicitan	23= 35 3 30= a^	limpia
+12.1.1-12.1.11	ahí,	f 4-	limpia
+12.1.1-12.1.11	pues	6= J y-	limpia
+12.1.1-12.1.11	con	4 t	limpia
+12.1.1-12.1.11	el	y^ e	limpia
+12.1.1-12.1.11	último	h^ q^ 32 23-	enmienda
+12.1.1-12.1.11	[correo]	126	codigo
+12.1.1-12.1.11	de	11.	limpia
+12.1.1-12.1.11	essa	a- m 20=	limpia
+12.1.1-12.1.11	corte	4 z 31=	limpia
+12.1.1-12.1.11	le	25	limpia
+12.1.1-12.1.11	han	2- t	limpia
+12.1.1-12.1.11	venido	11= 32- 13.	limpia
+12.1.1-12.1.11	[respuesta]s	214 f^	probable
+12.1.1-12.1.11	favorables,	1. 13= 15- g 25 m	limpia
+12.1.1-12.1.11	y	q	limpia
+12.1.1-12.1.11	ya	10-	limpia
+12.1.1-12.1.11	se	21=	limpia
+12.1.1-12.1.11	habla	2- t^ 15	limpia
+12.1.1-12.1.11	en	de	limpia
+12.1.1-12.1.11	que	6	limpia
+12.1.1-12.1.11	pasará	2= 20= 15-	limpia
+12.1.1-12.1.11	a	f	limpia
+12.1.1-12.1.11	la	15	limpia
+12.1.1-12.1.11	abitación	f- 12 30= 3 do	limpia
+12.1.1-12.1.11	del	11. e	limpia
+12.1.1-12.1.11	palacio.	2= 15 3 v	limpia
+12.1.1-12.1.11	Conoce	4 33- 2	limpia
+12.1.1-12.1.11	los	45 m	limpia
+12.1.1-12.1.11	humores	6- 23- 25- f^	limpia
+12.1.1-12.1.11	destos	11. m 33= y-	limpia
+12.1.1-12.1.11	pueblos,	6= a- x^ t^ 45 m	enmienda
+12.1.1-12.1.11	y	q	limpia
+12.1.1-12.1.11	se	21=	limpia
+12.1.1-12.1.11	vale	10= 25	limpia
+12.1.1-12.1.11	oportunamente	b^ 5= z 34= 30- 21- t 31=	limpia
+12.1.1-12.1.11	de	11.	limpia
+12.1.1-12.1.11	los	45 m	limpia
+12.1.1-12.1.11	medios	21- 12. v f^	limpia
+12.1.1-12.1.11	que	6	limpia
+12.1.1-12.1.11	facilitan	1. 3 35 30= a^	limpia
+12.1.1-12.1.11	el	J q^	limpia
+12.1.1-12.1.11	buen	14 a- t	limpia
+12.1.1-12.1.11	suceso	24= 2 23=	limpia
+12.1.1-12.1.11	de	11.	limpia
+12.1.1-12.1.11	<x->	x-	sin leer
+12.1.1-12.1.11	les	25 m	limpia
+12.1.1-12.1.11	ha	2-	limpia
+12.1.1-12.1.11	pedido	3= 12. 13.	limpia
+12.2.1-12.2.4	ha	2-	limpia
+12.2.1-12.2.4	sabido	20= 12 13.	limpia
+12.2.1-12.2.4	ganar	20 30- z	limpia
+12.2.1-12.2.4	a	f	limpia
+12.2.1-12.2.4	los	45 f^	limpia
+12.2.1-12.2.4	decanos	11. 1 33- f^	limpia
+12.2.1-12.2.4	de	11.	limpia
+12.2.1-12.2.4	la	15	limpia
+12.2.1-12.2.4	Burgesía,	14 e^ 21 23 f-	enmienda
+12.2.1-12.2.4	y	q	limpia
+12.2.1-12.2.4	a	f	limpia
+12.2.1-12.2.4	los	45 m	limpia
+12.2.1-12.2.4	que	6	limpia
+12.2.1-12.2.4	eran	J 15- t	limpia
+12.2.1-12.2.4	los	45 f^	limpia
+12.2.1-12.2.4	más	20- y-	limpia
+12.2.1-12.2.4	opuesto	v 6= y^ m 33=	limpia
+12.2.5-12.2.6	estas	y^ m 30= f^	limpia
+12.2.5-12.2.6	cosas	4 20= y-	limpia
+12.2.5-12.2.6	contribuyrán	4 t n 35- 14 q 15- a^	limpia
+12.2.5-12.2.6	mucho	24- h 5-	limpia
+12.2.5-12.2.6	a	f-	limpia
+12.2.5-12.2.6	su	24=	limpia
+12.2.5-12.2.6	permanencia	3= z 20- 31- a^ 3 f	limpia
+12.3.1-12.3.2	en	de	limpia
+12.3.1-12.3.2	que	6	limpia
+12.3.1-12.3.2	ha	2-	limpia
+12.3.1-12.3.2	obrado	v g 15- 13	enmienda
+12.3.1-12.3.2	mucho	24- h 5-	limpia
+12.3.1-12.3.2	Conchillos	4 t- u^ 4- fo m	limpia

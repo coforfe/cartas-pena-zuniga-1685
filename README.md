@@ -32,6 +32,7 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 - **The table works on the passage set aside** (checked). It reads 228 letters with a score of −2.05; the best of 1,000 shuffled tables reaches only −4.22 (test 4).
 - **The numbers go in rows of five**: one consonant with a, e, i, o, u (checked). With the numbers in disorder, the same program gives much worse scores (test 3).
 - **854 of the 856 signs that carry meaning are read**: 841 (98.2%) just as they are written and 13 with a small correction, all of them [in plain view](resultados/lectura_por_signos_v1.txt).
+- **By words, 321 of 337 (95.3%)** come out whole with no correction, code words included ([list](resultados/palabras_v1.tsv)). The other 16 hold a correction, an unread sign or the probable 214.
 - **The history fits** (inferred): Agurto was the new governor, La Cantina's trial had just taken place, and Lira was secretary of the *Despacho*.
 
 ### What we do not know
@@ -180,6 +181,7 @@ python3 -I analisis/buscador_letras.py . carta 3000000
 python3 -I analisis/buscador_filas.py . 301 8 200 orden
 python3 -I analisis/prueba_apartado.py . comprobar
 python3 -I analisis/edicion_1685.py .
+python3 -I analisis/recuento_palabras.py .
 ```
 
 ## Licence and credits
