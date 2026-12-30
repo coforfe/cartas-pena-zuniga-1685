@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="3 = ci; 3 struck through = hi; 3 with a stroke above = pi; 3 with a dot = fi; m = s; ba = za; 215 = Rey, the King">
+<rect width="900" height="230" rx="10" fill="#fbf7ee"/>
+<g text-anchor="middle">
+<text x="72" y="105" font-size="56" fill="#1f3a5f">3</text>
+<text x="72" y="146" font-size="15" fill="#b3541e">no mark</text>
+<text x="72" y="198" font-size="32" fill="#111">ci</text>
+<text x="198" y="105" font-size="56" fill="#1f3a5f">3</text>
+<path d="M174 88 h48" stroke="#b3541e" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="198" y="146" font-size="15" fill="#b3541e">struck through</text>
+<text x="198" y="198" font-size="32" fill="#111">hi</text>
+<text x="324" y="105" font-size="56" fill="#1f3a5f">3</text>
+<path d="M304 52 h40" stroke="#b3541e" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="324" y="146" font-size="15" fill="#b3541e">stroke above</text>
+<text x="324" y="198" font-size="32" fill="#111">pi</text>
+<text x="450" y="105" font-size="56" fill="#1f3a5f">3</text>
+<circle cx="474" cy="102" r="4.5" fill="#b3541e"/>
+<text x="450" y="146" font-size="15" fill="#b3541e">dot after</text>
+<text x="450" y="198" font-size="32" fill="#111">fi</text>
+<text x="576" y="105" font-size="56" fill="#1f3a5f">m</text>
+<text x="576" y="146" font-size="15" fill="#b3541e">letter</text>
+<text x="576" y="198" font-size="32" fill="#111">s</text>
+<text x="702" y="105" font-size="56" fill="#1f3a5f">ba</text>
+<text x="702" y="146" font-size="15" fill="#b3541e">syllable</text>
+<text x="702" y="198" font-size="32" fill="#111">za</text>
+<text x="828" y="105" font-size="56" fill="#1f3a5f">215</text>
+<text x="828" y="146" font-size="15" fill="#b3541e">word</text>
+<text x="828" y="198" font-size="32" fill="#111">Rey</text>
+</g></svg>

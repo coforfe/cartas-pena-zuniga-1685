@@ -1,0 +1,161 @@
+Signo a signo. Encima, lo escrito; debajo, su valor. «·» signo sin valor; {…} enmienda (ver ENMIENDAS en analisis/edicion_1685_datos.py); [palabra] código de palabra; <…> sin leer. La ñ se escribe como n.
+
+# D.10, 22-8-1685 (PARES 3920970)
+10.1.1   # 9 8 23= t 20- m 12=
+           · · so  n ma  s vi
+10.1.2   10= f^ 15 y- J m 3= 15- a^ ba f^ 11. q^ 21=
+         va  s  la s  e s pe ra  n  za s  de  l  se
+10.1.3   33- z f- 24 e^ 33= 11. 6   21= 25 4  t 32= 34-
+         no  r a  gu r  to  de  que se  le co n ti  nu
+10.1.4   f- 15- q 33= 13. 45 3. f 11. 15 21= 33- 15-
+         a  ra  y to  do  lo fi a de  la se  no  ra
+10.1.5   6   25 4- bo 20- J m n 25- 11. 1  v^ 5= 172
+         que le hi zo ma  e s t re  de  ca m  po [general]
+10.1.6   4  a^ J e f- 2  t 12. y^ a^ 31= 6   10= 20
+         co n  e l a  ce n di  e  n  te  que va  ga
+10.1.7   30- t 13. 24= 20- 35- 13. 4  a^ J e 215.
+         na  n do  su  ma  ri  do  co n  e l [Rey]
+10.1.8   ZZ /
+         
+10.1.9   9 J m 31= 165          4  a^ 32= 34- f
+         · e s te  [gobernador] co n  ti  nu  a
+10.2.1   24= m 20- p o- 20- f^ 11. 20 30- z f
+         su  s ma  x i  ma  s  de  ga na  r a
+10.2.2   x 15 o 23= # /
+         p la u so
+10.2.3   7 8 J q^ f o 12. y^ t
+         · · e l  a u di  e  n
+10.2.4   3  a- z q h 35- m 32= a^ 4  t J m 33=
+         ci e  r y c ri  s ti  n  co n e s to
+10.2.5   21= x 45- 21- 31= J e c^ 35- 21- 45- f 3.
+         se  p ro  me  te  e l p  ri  me  ro  a fi
+10.2.6   z 20- e^ 21= y^ t 24= 6= J m 33= q 6   2
+         r ma  r  se  e  n su  pu e s to  y que ce
+10.2.7   20= 15- 15 3= z- 21= 5  3  do 6   2- 2= 11.
+         sa  ra  la pe r  se  cu ci on que ha pa de
+10.2.8   3  13. # 11. 23- 31= m /
+         ci do    de  mo  te  s
+10.2.9   11 e^ 21
+         be r  ge
+10.2.10  q 6   / 9 8 11. 23- n
+         y que   · · de  mo  t
+10.2.11  a- m /
+         e  s
+10.2.12  7 11 z 21 k^ y # /
+         · be r ge y  q
+10.4.1   7 9 11. 23- 31= m /
+         · · de  mo  te  s
+10.4.2   f 4- 33- 6   z 15   a^ f y o c J
+         a hi no  que r {ra} n  a q u i e
+10.4.3   t 21= 2= 10. z 15 4. e^ 20- 6   21= 11.
+         n se  pa da  r la fo r  ma  que se  de
+10.4.4   12= J 15- f y^ m 31-  20- 31- 33 # /
+         vi  e ra  a e  s {te} ma  ne  jo
+10.4.5   7 9 4= 1  z
+         · · pi ca r
+10.4.6   12. f m q 30= t 33= f- 14 23= /
+         di  a s y ta  n to  a  bu so
+10.5.1   # 7 J a^ y^ e^  31= 170        a- e 21= 33- z
+           · e n  e  {s} te  [gobierno] e  l se  no  r
+10.5.2   f- 24 z 33= 9 ZZ /
+         a  gu r to  ·
+
+# D.11, 5-9-1685 (PARES 3920971)
+11.4.1   # 24- q y^ m g^ 25- h 2- J y- 15 f 22-
+           mu  y e  s t  re  c ha e s  la a mi
+11.4.2   m n f- x^ 6   32= a- 31- J m 31= 165          4  t
+         s t a  d  que ti  e  ne  e s te  [gobernador] co n
+11.4.3   35 15- y^ e d^ o f q^ 4  t 15 m c a^ 21-
+         li ra  e  l q  u a l  co n la s i n  me
+11.4.4   t 20= y- v 5  2= 3  e- 31- m 11. e 11. f^
+         n sa  s  o cu pa ci o  ne  s de  l de  s
+11.4.5   2= h 5- 33- 11. 30 x^ J y^ m u^ 35- 12= z
+         pa c ho no  de  ja d  e e  s c  ri  vi  r
+11.4.6   25 a 15   t 11. y- 13= 55 21- 31- m q f v
+         le g {ra} n de  s  vo  lu me  ne  s y a o
+11.4.7   15- 21= n 15- 10= 30 4  t 20- 13- z J f^ 5.
+         ra  se  t ra  va  ja co n ma  yo  r e s  fu
+11.4.8   a- e^ bo 2= 15- 6   4  t 32= 34- J 24= di 31=
+         e  r  zo pa ra  que co n ti  nu  e su  in te
+11.4.9   35- t 7 8 /
+         ri  n · ·
+11.4.10  9 w 300 15 216     y^ m h 35- 11= 4  t J y-
+         · · ·   la [Reina] e  s c ri  ve  co n e s
+11.4.11  31= 126      f 15 4= 30- 6   21= 5- e 20 10= 11. 6   21=
+         te  [correo] a la pi na  que se  ho l ga va  de  que se
+11.4.12  25 4  t 32= 34- s   21= f f- 24 z 33= de J m
+         le co n ti  nu  {a} se  a a  gu r to  en e s
+11.4.13  31= 170.       /
+         te  [gobierno]
+11.4.14  # 34
+           ju
+11.4.15  m 32= 3. 1  15 216     f 15 1  t 32= a^ 15 fa
+         s ti  fi ca la [Reina] a la ca n ti  n  la lla
+11.4.16  20- c 33- 2  t 31= q 21= 6   30 4  t a 15-
+         ma  i no  ce n te  y se  que ja co n g ra
+11.4.17  a^ 11. 21= t 32= 22- J t 33= 11. e 35- 23 e^
+         n  de  se  n ti  mi  e n to  de  l ri  go r
+11.4.18  4  t 6   15 2- t n 15- 30= 13. /
+         co n que la ha n t ra  ta  do
+11.5.1   # q 4  a^ J m 33= 32= y^ 31-
+           y co n  e s to  ti  e  ne
+11.5.2   x 25- 31= p 33= 11. 2- g 15 z 24- q f 21-
+         p re  te  x to  de  ha b la r mu  y a me
+11.5.3   34- 13. 6= t^ 35 1  k^ 21= h 25- 30= 21- t 31=
+         nu  do  pu b  li ca y  se  c re  ta  me  n te
+11.5.4   f e 21= 33- e^ f- 24 z 33= w o t 12   f 15
+         a l se  no  r  a  gu r to  · u n {di} a la
+11.5.5   3  33= J t 15 o^ a 25 22= f 11. 15 m o z
+         ci to  e n la i  g le si  a de  la s u r
+11.5.6   24= 35 30- f^ y^ m 30= 10= 24- q a- t m^ 25-
+         su  li na  s  e  s ta  va  mu  y e  n g  re
+11.5.7   q 13. k   4  t f- 2. 5-  31= J t 15 1  15- #
+         y do  {y} co n a  fe {i} te  e n la ca ra
+11.5.8   15 2- 20- t 10. 13. x^ f z 4  h 3- 4  t 6
+         la ha ma  n da  do  d  a r co c he co n que
+11.5.9   11= 23- m f- 15 21= 33- 15- 4= 30- f- t 10. z
+         ve  mo  s a  la se  no  ra  pi na  a  n da  r
+11.5.10  5= e-  J f^ 30= m 1  fe  y- q y^ t a- e 34=
+         po {r} e s  ta  s ca lle s  y e  n e  l tu
+11.5.11  z 4  a^ 15 35 t^ 25- f- 11. e 165          # /
+         r co n  la li b  re  a  de  l [gobernador]
+
+# D.12, septiembre de 1685 (PARES 3920972)
+12.1.1   360. 7 9 2= 25- 2  6   J m 31= 165          21= x 45-
+         ·    · · pa re  ce que e s te  [gobernador] se  p ro
+12.1.2   21- 31= du 15 z 23 di 31= 35- t 4  a^ 15 y- 206
+         me  te  un la r go in te  ri  n co n  la s  <206>
+12.1.3   a- f^ 11. 45 m 6   45 23= 35 3  30= a^ f 4- 6= J
+         e  s  de  lo s que lo so  li ci ta  n  a hi pu e
+12.1.4   y- 4  t y^ e h^ q^ 32   23- 126      11. a- m 20= 4
+         s  co n e  l u  l  {ti} mo  [correo] de  e  s sa  co
+12.1.5   z 31= 25 2- t 11= 32- 13. 214         f^ 1. 13= 15- g 25
+         r te  le ha n ve  ni  do  [respuesta] s  fa vo  ra  b le
+12.1.6   m q 10- 21= 2- t^ 15 de 6   2= 20= 15- f 15
+         s y ya  se  ha b  la en que pa sa  ra  a la
+12.1.7   f- 12 30= 3  do 11. e 2= 15 3  v # 4  33- 2  45
+         a  bi ta  ci on de  l pa la ci o   co no  ce lo
+12.1.8   m 6- 23- 25- f^ 11. m 33= y- 6= a- x^ t^ 45 m
+         s hu mo  re  s  de  s to  s  pu e  {} b  lo s
+12.1.9   q 21= 10= 25 b^ 5= z 34= 30- 21- t 31= 11. 45
+         y se  va  le o  po r tu  na  me  n te  de  lo
+12.1.10  m 21- 12. v f^ 6   1. 3  35 30= a^ J q^ 14 a-
+         s me  di  o s  que fa ci li ta  n  e l  bu e
+12.1.11  t 24= 2  23= 11. x-   25 m 2- 3= 12. 13. 360. /
+         n su  ce so  de  <x-> le s ha pe di  do  ·
+12.2.1   320. 2- 20= 12
+         ·    ha sa  bi
+12.2.2   13. 20 30- z f 45 f^ 11. 1  33- f^ 11. 15 14 e^ 21
+         do  ga na  r a lo s  de  ca no  s  de  la bu r  ge
+12.2.3   23   f- q f 45 m 6   J 15- t 45 f^ 20- y- v 6=
+         {si} a  y a lo s que e ra  n lo s  ma  s  o pu
+12.2.4   y^ m 33= # /
+         e  s to
+12.2.5   # y^ m 30= f^ 4  20= y- 4  t n 35- 14 q
+           e  s ta  s  co sa  s  co n t ri  bu y
+12.2.6   15- a^ 24- h 5- f- 24= 3= z 20- 31- a^ 3  f 400. /
+         ra  n  mu  c ho a  su  pe r ma  ne  n  ci a ·
+12.3.1   # 400 de 6   2- v g 15- 13   24- h
+           ·   en que ha o b ra  {do} mu  c
+12.3.2   5- 4  t- u^ 4- fo  m # /
+         ho co n  c  hi llo s

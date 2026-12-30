@@ -1,0 +1,1 @@
+vocales [-3419.2 -3497.1 -3501.9 -3520.3 -3581.1 -3593.2 -3633.6 -3717. ] ['aeuoi', 'eiaou', 'uaioe', 'iaueo', 'aeiuo', 'aeuio', 'uioea', 'euoia']
